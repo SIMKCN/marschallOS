@@ -2,18 +2,50 @@
 # MarschallOS
 
 An image with all the tools I need and want in an OS. 
+Its based on Fedora Silverblue and Kinoite, first one for Gnome, last one for the KDE image. 
 
+## GNOME Image
+Following software ships with the GNOME image of MarschallOS:
+  - com.rafaelmardojai.Blanket
+  - org.gnome.Podcasts
+  - dev.geopjr.Tuba
+  - org.gnome.Solanum
+  - org.gnome.Snapshot
+  - org.gnome.Loupe
+  - com.mattjakeman.ExtensionManager
 
-## BlueBuild Template &nbsp; [![bluebuild build badge](https://github.com/blue-build/template/actions/workflows/build.yml/badge.svg)](https://github.com/blue-build/template/actions/workflows/build.yml)
+### GNOME Extensions:
+  - Blur my Shell
+  - Dash to Dock
+  - Copyous
 
-See the [BlueBuild docs](https://blue-build.org/how-to/setup/) for quick setup instructions for setting up your own repository based on this template.
+## KDE Image
 
-After setup, it is recommended you update this README to describe your custom image.
+Currently only ships the flatpaks listed below. 
+
+# Flatpaks in all images
+
+Following flatpaks are included in both images:
+  - com.valvesoftware.Steam
+  - md.obsidian.Obsidian
+  - com.bitwarden.desktop
+  - org.signal.Signal
+  - com.visualstudio.code
+  - com.ranfdev.DistroShelf
+  - com.todoist.Todoist
+  - io.podman_desktop.PodmanDesktop
+  - com.discordapp.Discord
+  - org.videolan.VLC
+  - org.localsend.localsend_app
+    
+This image is built with [BlueBuild](https://blue-build.org/). 
+
+## *New Image* Budgie Desktop
+Ships the same software as the KDE image except using the Budgie Desktop.
+I'm planning to make this one the default image.
+
 
 ### Installation
-
-> [!WARNING]  
-> [This is an experimental feature](https://www.fedoraproject.org/wiki/Changes/OstreeNativeContainerStable), try at your own discretion.
 
 To rebase an existing atomic Fedora installation to the latest build:
 
