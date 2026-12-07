@@ -24,11 +24,13 @@ modules:
     repos:
       copr:
         - atim/starship
+        - ublue-os/staging
     install:
       packages:
         - micro
         - starship
         - fastfetch
+        - topgrade
         - plasma-bigscreen
     remove:
       packages:
