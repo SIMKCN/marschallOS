@@ -33,7 +33,6 @@ modules:
         - fastfetch
         - topgrade
         - wofi
-        - kanshi
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
