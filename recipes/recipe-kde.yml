@@ -15,6 +15,10 @@ modules:
   - type: brew
     nofile-limits: true
     brew-analytics: false
+  - type: systemd
+    system:
+      enabled:
+        - plasma-login-manager.service
   - type: dnf
     repos:
       copr:
@@ -26,7 +30,6 @@ modules:
         - starship
         - fastfetch
         - topgrade
-        - plasma-bigscreen
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
@@ -36,3 +39,6 @@ modules:
         - nvtop
   - from-file: flatpaks/kde-flatpaks.yml
   - type: signing # this sets up the proper policy & signing files for signed images to work full
+    #
+    #
+    
