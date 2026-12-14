@@ -1,0 +1,14 @@
+type: default-flatpaks@v1
+
+user:
+  install:
+    - com.bitwarden.desktop
+    - org.signal.Signal
+    - org.videolan.VLC
+    - org.localsend.localsend_app
+    - md.obsidian.Obsidian
+    - com.valvesoftware.Steam
+    - com.visualstudio.code
+    - com.todoist.Todoist
+    - io.podman_desktop.PodmanDesktop
+    - com.discordapp.Discord

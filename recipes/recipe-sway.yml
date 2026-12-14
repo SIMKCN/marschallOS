@@ -25,11 +25,13 @@ modules:
     repos:
       copr:
         - atim/starship
+        - ublue-os/staging
     install:
       packages:
         - micro
         - starship
         - fastfetch
+        - topgrade
         - wofi
     remove:
       packages:
@@ -40,5 +42,5 @@ modules:
         - nvtop
         - rofi
 
-
+  - from-file: flatpaks/default-flatpaks.yml
   - type: signing # this sets up the proper policy & signing files for signed images to work full
