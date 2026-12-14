@@ -48,7 +48,7 @@ Following flatpaks are included:
 
 
 
-This image is built with [BlueBuild](https://blue-build.org/]. 
+This image is built with [BlueBuild](https://blue-build.org/). 
 
 ### Installation
 
