@@ -18,7 +18,7 @@ modules:
   - type: systemd
     system:
       enabled:
-        - plasma-login-manager.service
+        - plasmalogin.service
   - type: dnf
     repos:
       copr:
