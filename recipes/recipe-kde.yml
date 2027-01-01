@@ -12,14 +12,13 @@ image-version: latest # You can pin to a specific version of Fedora as well
 # module configuration, executed in order
 # you can include multiple instances of the same module
 modules:
-  - type: files
-    files:
-      - source: system
-        destination: / # copies files/system/* (* means everything inside it) into your image's root folder /
-  - type: gschema-overrides 
   - type: brew
     nofile-limits: true
     brew-analytics: false
+  - type: systemd
+    system:
+      enabled:
+        - plasmalogin.service
   - type: dnf
     repos:
       copr:
@@ -31,7 +30,6 @@ modules:
         - starship
         - fastfetch
         - topgrade
-        - plasma-bigscreen
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
@@ -41,3 +39,6 @@ modules:
         - nvtop
   - from-file: flatpaks/kde-flatpaks.yml
   - type: signing # this sets up the proper policy & signing files for signed images to work full
+    #
+    #
+    
