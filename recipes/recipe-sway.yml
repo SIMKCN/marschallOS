@@ -34,6 +34,7 @@ modules:
         - topgrade
         - wofi
         - kanshi
+        - ufw
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
